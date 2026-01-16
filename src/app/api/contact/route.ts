@@ -1,7 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
-import { PrismaClient } from "@/generated/prisma/client";
+import { PrismaClient } from "../../../generated/prisma/client";
+import { PrismaPlanetScale } from '@prisma/adapter-planetscale';
 
-const prisma = new PrismaClient();
+const adapter = new PrismaPlanetScale({ url: process.env.DATABASE_URL! });
+
+const prisma = new PrismaClient({ adapter });
 
 export async function POST(request: NextRequest) {
   try {

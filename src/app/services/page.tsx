@@ -8,6 +8,19 @@ export const metadata = {
   keywords: "development services, web development, mobile development, API development, cloud hosting, software solutions",
 };
 
+const getServiceUrl = (title: string) => {
+  const urlMap: { [key: string]: string } = {
+    "Web Development": "web-development",
+    "Mobile App Development": "mobile-app-development",
+    "API Development & Integrations": "api-development",
+    "Cloud Hosting & DevOps": "cloud-hosting",
+    "QA Testing Services": "qa-testing-services",
+    "App & Network Security Services": "app-network-security-services",
+    "Security Audits": "security-audits"
+  };
+  return urlMap[title] || title.toLowerCase().replace(/\s+/g, '-');
+};
+
 export default function ServicesPage() {
   return (
     <Layout>
@@ -55,7 +68,7 @@ export default function ServicesPage() {
                 </div>
 
                 <Link
-                  href={`/services/${service.title.toLowerCase().replace(/\s+/g, '-').replace(',', '').replace('app', 'app')}`}
+                  href={`/services/${getServiceUrl(service.title)}`}
                   className="inline-flex items-center text-purple-600 hover:text-purple-700 font-semibold"
                 >
                   Learn More

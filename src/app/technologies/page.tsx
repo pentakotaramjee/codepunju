@@ -2,9 +2,9 @@ import Layout from "@/components/Layout";
 import { technologies } from "@/lib/content";
 
 export const metadata = {
-  title: "Technology Stack - CodePunju | Web, Mobile, Cloud Technologies",
-  description: "Explore our comprehensive technology stack including React, Node.js, Python, AWS, Docker, and more. Modern tools for scalable development.",
-  keywords: "technology stack, development tools, programming languages, frameworks, cloud platforms, databases",
+  title: "Technology Stack - CodePunju | Complete Development & Security Technologies",
+  description: "Explore our comprehensive technology stack covering web development, mobile apps, APIs, cloud hosting, QA testing, and security services. Modern tools for scalable, secure development.",
+  keywords: "technology stack, development tools, programming languages, frameworks, cloud platforms, databases, testing tools, security technologies, QA automation",
 };
 
 export default function TechnologiesPage() {
@@ -20,9 +20,12 @@ export default function TechnologiesPage() {
   const categoryColors = {
     Frontend: "bg-gradient-to-r from-blue-100 to-purple-100 text-purple-800",
     Backend: "bg-green-100 text-green-800",
+    Mobile: "bg-pink-100 text-pink-800",
     Database: "bg-purple-100 text-purple-800",
     Cloud: "bg-orange-100 text-orange-800",
     DevOps: "bg-red-100 text-red-800",
+    Testing: "bg-yellow-100 text-yellow-800",
+    Security: "bg-gray-100 text-gray-800",
   };
 
   return (
@@ -35,7 +38,7 @@ export default function TechnologiesPage() {
               Our Technology Stack
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              We leverage cutting-edge technologies and frameworks to build scalable, secure, and high-performance applications.
+              We leverage cutting-edge technologies across web development, mobile apps, APIs, cloud infrastructure, testing, and security to deliver comprehensive solutions.
             </p>
           </div>
         </div>
@@ -50,18 +53,21 @@ export default function TechnologiesPage() {
                 <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                   {category} Technologies
                 </h2>
-                <p className="text-xl text-gray-600">
+                <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                   {category === 'Frontend' && 'Modern frameworks for exceptional user experiences'}
                   {category === 'Backend' && 'Scalable server-side technologies and APIs'}
+                  {category === 'Mobile' && 'Cross-platform and native mobile development frameworks'}
                   {category === 'Database' && 'Reliable data storage and management solutions'}
                   {category === 'Cloud' && 'Leading cloud platforms for deployment and scaling'}
                   {category === 'DevOps' && 'Automation tools for efficient development and deployment'}
+                  {category === 'Testing' && 'Comprehensive testing frameworks and quality assurance tools'}
+                  {category === 'Security' && 'Security standards, compliance frameworks, and protection tools'}
                 </p>
               </div>
 
-              <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+              <div className="flex flex-wrap justify-center gap-6">
                 {techs.map((tech, index) => (
-                  <div key={index} className="bg-gray-50 p-6 rounded-lg text-center hover:shadow-lg transition-shadow">
+                  <div key={index} className="bg-gray-50 p-6 rounded-lg hover:shadow-lg transition-shadow text-center w-40">
                     <div className={`inline-block px-3 py-1 rounded-full text-sm font-medium mb-3 ${categoryColors[tech.category as keyof typeof categoryColors]}`}>
                       {tech.category}
                     </div>

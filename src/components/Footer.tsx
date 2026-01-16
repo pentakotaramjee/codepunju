@@ -9,11 +9,14 @@ export default function Footer() {
       { href: "/services/mobile-app-development", label: "Mobile Development" },
       { href: "/services/api-development", label: "API Development" },
       { href: "/services/cloud-hosting", label: "Cloud Hosting" },
+      { href: "/services/qa-testing-services", label: "QA Testing" },
+      { href: "/services/app-network-security-services", label: "Security Services" },
+      { href: "/services/security-audits", label: "Security Audits" },
     ],
     company: [
       { href: "/about", label: "About Us" },
       { href: "/portfolio", label: "Portfolio" },
-      { href: "/blog", label: "Blog" },
+      { href: "/career", label: "Careers" },
       { href: "/contact", label: "Contact" },
     ],
     legal: [

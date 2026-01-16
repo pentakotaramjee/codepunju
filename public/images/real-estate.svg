@@ -1,0 +1,13 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#f3f4f6"/>
+  <g transform="translate(150,100)">
+    <polygon points="50,20 70,35 70,65 30,65 30,35" fill="#1f2937"/>
+    <polygon points="40,35 60,35 60,50 40,50" fill="#3b82f6"/>
+    <rect x="45" y="40" width="10" height="8" fill="#ffffff"/>
+    <rect x="35" y="55" width="10" height="10" fill="#10b981"/>
+    <rect x="55" y="55" width="10" height="10" fill="#f59e0b"/>
+    <circle cx="50" cy="70" r="5" fill="#6b7280"/>
+    <circle cx="65" cy="70" r="5" fill="#6b7280"/>
+  </g>
+  <text x="200" y="250" text-anchor="middle" fill="#6b7280" font-family="Arial" font-size="16">Real Estate App</text>
+</svg>

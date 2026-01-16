@@ -12,7 +12,7 @@ export default function Header() {
     { href: "/services", label: "Services" },
     { href: "/technologies", label: "Technologies" },
     { href: "/portfolio", label: "Portfolio" },
-    { href: "/blog", label: "Blog" },
+    { href: "/career", label: "Career" },
     { href: "/contact", label: "Contact" },
   ];
 

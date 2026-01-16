@@ -33,6 +33,21 @@ export const homeContent = {
         title: "Cloud Hosting & DevOps",
         description: "Scalable cloud infrastructure, deployment automation, monitoring, and ongoing maintenance services.",
         features: ["AWS/Azure/GCP", "CI/CD Pipelines", "Monitoring & Alerts", "24/7 Support"]
+      },
+      {
+        title: "QA Testing Services",
+        description: "Comprehensive quality assurance and testing services to ensure your applications are bug-free and perform optimally.",
+        features: ["Manual Testing", "Automated Testing", "Performance Testing", "Security Testing"]
+      },
+      {
+        title: "App & Network Security Services",
+        description: "Advanced security solutions to protect your applications, networks, and data from cyber threats and vulnerabilities.",
+        features: ["Security Audits", "Penetration Testing", "Network Security", "Data Encryption"]
+      },
+      {
+        title: "Security Audits",
+        description: "Comprehensive security assessments and compliance audits to ensure your systems meet industry standards and regulatory requirements.",
+        features: ["ISO 27001 Certification", "ISO 9001 Certification", "SOC 2 Compliance", "Cert-In Empaneled"]
       }
     ]
   },
@@ -54,56 +69,85 @@ export const homeContent = {
 };
 
 export const aboutContent = {
-  title: "About CodePunju - Professional Development Company",
-  metaDescription: "Learn about CodePunju, a leading development company with 15+ years of experience in web, mobile, and software development services.",
-  keywords: "about CodePunju, development company, web development team, software experts",
+  title: "About CodePunju - Jayanth Changala's Development Company",
+  metaDescription: "Learn about CodePunju, founded by Jayanth Changala, offering comprehensive web, mobile, API development, cloud hosting, QA testing, and security audit services.",
+  keywords: "about CodePunju, Jayanth Changala, development company, web development, software development, cybersecurity",
   hero: {
     title: "About CodePunju",
-    subtitle: "Building the future of digital solutions"
+    subtitle: "Empowering businesses through innovative technology solutions"
   },
   story: {
     title: "Our Story",
-    content: "Founded with a passion for technology and innovation, CodePunju has been at the forefront of digital transformation for over 15 years. We started as a small team of developers and have grown into a full-service development company, serving clients worldwide."
+    content: "CodePunju was founded by Jayanth Changala, a passionate technology professional dedicated to delivering exceptional development services. Starting with a vision to provide comprehensive technology solutions, Jayanth established CodePunju to bridge the gap between business requirements and technical implementation. Today, CodePunju stands as a trusted partner for businesses seeking end-to-end development services, from concept to deployment and ongoing support."
   },
   mission: {
     title: "Our Mission",
-    content: "To empower businesses with cutting-edge technology solutions that drive growth, efficiency, and competitive advantage in the digital age."
+    content: "To bridge the gap between innovative ideas and successful digital implementations, providing businesses with reliable, secure, and scalable technology solutions that drive measurable growth and competitive advantage."
   },
   values: [
     {
-      title: "Quality First",
-      description: "We never compromise on quality. Every project undergoes rigorous testing and follows industry best practices."
+      title: "Security First Approach",
+      description: "Every solution we build incorporates security by design, ensuring that data protection and compliance are never afterthoughts."
     },
     {
-      title: "Innovation",
-      description: "We stay ahead of technology trends and continuously adopt new tools and methodologies to deliver better solutions."
+      title: "Technical Excellence",
+      description: "We stay at the forefront of technology trends, continuously learning and implementing the latest tools and methodologies."
     },
     {
-      title: "Client Partnership",
-      description: "We work as your technology partners, not just service providers, ensuring long-term success."
+      title: "Client-Centric Partnership",
+      description: "We work closely with our clients as trusted technology advisors, understanding their business goals and challenges."
     },
     {
-      title: "Transparency",
-      description: "Open communication, clear timelines, and honest feedback are the cornerstones of our client relationships."
+      title: "Integrity & Transparency",
+      description: "Honest communication, clear project timelines, and realistic expectations form the foundation of all our relationships."
+    },
+    {
+      title: "Continuous Innovation",
+      description: "We believe in evolving with technology, regularly updating our skills and adopting new approaches to deliver cutting-edge solutions."
     }
   ],
+  expertise: {
+    title: "Areas of Expertise",
+    areas: [
+      {
+        title: "Full-Stack Development",
+        description: "End-to-end web and mobile application development using modern frameworks and technologies."
+      },
+      {
+        title: "API Development & Integration",
+        description: "Building scalable REST APIs, GraphQL services, and seamless third-party integrations."
+      },
+      {
+        title: "Cloud Infrastructure",
+        description: "Designing and implementing secure, scalable cloud solutions on AWS, Azure, and Google Cloud."
+      },
+      {
+        title: "Quality Assurance",
+        description: "Comprehensive testing strategies including automated testing, performance testing, and security testing."
+      },
+      {
+        title: "Security & Compliance",
+        description: "Security audits, penetration testing, and compliance certifications (ISO 27001, SOC 2, etc.)."
+      }
+    ]
+  },
   team: {
-    title: "Our Expert Team",
+    title: "Our Professional Network",
     members: [
       {
-        name: "John Doe",
-        role: "Lead Developer",
-        bio: "15+ years in full-stack development"
+        name: "Jayanth Changala",
+        role: "Founder & Lead Consultant",
+        bio: "Dedicated technology professional specializing in web development, mobile applications, API integrations, and security solutions."
       },
       {
-        name: "Jane Smith",
-        role: "UI/UX Designer",
-        bio: "Creative designer with 10+ years experience"
+        name: "Development Specialists",
+        role: "Senior Developers",
+        bio: "Expert team of React, Node.js, Python, and mobile app developers with extensive experience in modern development practices."
       },
       {
-        name: "Mike Johnson",
-        role: "DevOps Engineer",
-        bio: "Cloud infrastructure and automation expert"
+        name: "Security Consultants",
+        role: "Compliance & Security Experts",
+        bio: "Certified professionals specializing in ISO standards, SOC 2 compliance, and cybersecurity best practices."
       }
     ]
   }
@@ -185,6 +229,63 @@ export const servicesContent = {
       "24/7 Monitoring & Support"
     ],
     technologies: ["AWS", "Azure", "Google Cloud", "Docker", "Kubernetes", "Terraform"]
+  },
+  qaTesting: {
+    title: "QA Testing Services - CodePunju",
+    metaDescription: "Comprehensive quality assurance and testing services including manual testing, automated testing, performance testing, and security testing for bug-free applications.",
+    keywords: "QA testing services, software testing, automated testing, performance testing, security testing, quality assurance",
+    hero: {
+      title: "QA Testing Services",
+      subtitle: "Ensuring quality and reliability in every application"
+    },
+    description: "Thorough testing services to identify and eliminate bugs, ensuring your applications perform optimally and deliver exceptional user experiences.",
+    features: [
+      "Manual Testing",
+      "Automated Testing",
+      "Performance Testing",
+      "Security Testing",
+      "Cross-browser Testing",
+      "Mobile Testing"
+    ],
+    technologies: ["Selenium", "Cypress", "Jest", "Postman", "JMeter", "OWASP ZAP"]
+  },
+  security: {
+    title: "App & Network Security Services - CodePunju",
+    metaDescription: "Advanced security services including security audits, penetration testing, network security, and data encryption to protect against cyber threats.",
+    keywords: "app security, network security, penetration testing, security audits, data encryption, cybersecurity",
+    hero: {
+      title: "App & Network Security Services",
+      subtitle: "Protecting your digital assets from cyber threats"
+    },
+    description: "Comprehensive security solutions to safeguard your applications, networks, and data from vulnerabilities and cyber attacks.",
+    features: [
+      "Security Audits",
+      "Penetration Testing",
+      "Network Security",
+      "Data Encryption",
+      "Vulnerability Assessment",
+      "Compliance & Certification"
+    ],
+    technologies: ["OWASP", "NIST", "ISO 27001", "Firewalls", "SIEM", "Encryption Tools"]
+  },
+  securityAudits: {
+    title: "Security Audits - CodePunju",
+    metaDescription: "Professional security audit services including ISO 27001, ISO 9001, SOC 2 compliance, and Cert-In empaneled certifications for comprehensive security assessment.",
+    keywords: "security audits, ISO 27001, ISO 9001, SOC 2, Cert-In empaneled, compliance audits, security certification",
+    hero: {
+      title: "Security Audits",
+      subtitle: "Ensuring compliance and security standards"
+    },
+    description: "Comprehensive security assessments and compliance audits to ensure your systems meet industry standards and regulatory requirements.",
+    features: [
+      "ISO 27001 Certification",
+      "ISO 9001 Certification",
+      "SOC 2 Compliance",
+      "Cert-In Empaneled",
+      "Risk Assessment",
+      "Compliance Reporting"
+    ],
+    technologies: ["ISO 27001", "ISO 9001", "SOC 2", "Cert-In", "NIST Framework", "GDPR"]
   }
 };
 
@@ -208,36 +309,58 @@ export const contactContent = {
   }
 };
 
-export const blogTopics = [
-  "10 Essential Tools for Modern Web Development in 2024",
-  "How to Choose Between Native and Cross-Platform Mobile Apps",
-  "Building Scalable APIs: Best Practices and Common Pitfalls",
-  "The Future of Cloud Computing: Trends to Watch",
-  "SEO Strategies for Single Page Applications",
-  "DevOps Automation: Streamlining Your Development Pipeline",
-  "UI/UX Design Trends That Will Dominate 2024",
-  "Securing Your Web Applications: A Comprehensive Guide",
-  "Performance Optimization Techniques for React Applications",
-  "The Rise of Headless CMS: Benefits and Implementation"
-];
 
 export const technologies = [
+  // Frontend Technologies
   { name: "React", category: "Frontend" },
   { name: "Next.js", category: "Frontend" },
   { name: "Vue.js", category: "Frontend" },
   { name: "Angular", category: "Frontend" },
+
+  // Backend Technologies
   { name: "Node.js", category: "Backend" },
   { name: "Python", category: "Backend" },
   { name: "PHP", category: "Backend" },
   { name: "Go", category: "Backend" },
+
+  // Mobile Technologies
+  { name: "React Native", category: "Mobile" },
+  { name: "Flutter", category: "Mobile" },
+  { name: "Swift", category: "Mobile" },
+  { name: "Kotlin", category: "Mobile" },
+  { name: "Ionic", category: "Mobile" },
+
+  // Database Technologies
   { name: "PostgreSQL", category: "Database" },
   { name: "MongoDB", category: "Database" },
   { name: "MySQL", category: "Database" },
   { name: "Redis", category: "Database" },
+
+  // Cloud Platforms
   { name: "AWS", category: "Cloud" },
   { name: "Azure", category: "Cloud" },
   { name: "Google Cloud", category: "Cloud" },
+
+  // DevOps & Infrastructure
   { name: "Docker", category: "DevOps" },
   { name: "Kubernetes", category: "DevOps" },
-  { name: "Terraform", category: "DevOps" }
+  { name: "Terraform", category: "DevOps" },
+
+  // Testing & QA
+  { name: "Selenium", category: "Testing" },
+  { name: "Cypress", category: "Testing" },
+  { name: "Jest", category: "Testing" },
+  { name: "Postman", category: "Testing" },
+  { name: "JMeter", category: "Testing" },
+  { name: "OWASP ZAP", category: "Testing" },
+
+  // Security & Compliance
+  { name: "OWASP", category: "Security" },
+  { name: "NIST", category: "Security" },
+  { name: "ISO 27001", category: "Security" },
+  { name: "ISO 9001", category: "Security" },
+  { name: "SOC 2", category: "Security" },
+  { name: "Cert-In", category: "Security" },
+  { name: "GDPR", category: "Security" },
+
 ];

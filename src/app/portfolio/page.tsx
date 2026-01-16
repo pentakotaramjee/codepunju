@@ -9,52 +9,60 @@ export const metadata = {
 
 const projects = [
   {
-    title: "E-Commerce Platform",
+    title: "Enterprise E-Commerce Platform",
     category: "Web Development",
-    description: "Full-stack e-commerce solution with payment integration, inventory management, and admin dashboard.",
+    description: "Full-stack e-commerce solution with advanced payment processing, inventory management, and comprehensive admin dashboard built with modern web technologies.",
     technologies: ["Next.js", "Node.js", "PostgreSQL", "Stripe"],
-    image: "/api/placeholder/400/300",
-    results: "300% increase in conversion rate, 50% faster load times"
+    image: "/images/ecommerce.svg",
+    results: "300% increase in conversion rate, 50% faster load times, $2M+ annual revenue"
   },
   {
-    title: "Fitness Tracking App",
-    category: "Mobile Development",
-    description: "Cross-platform mobile app for fitness tracking with social features and workout plans.",
-    technologies: ["React Native", "Firebase", "MongoDB"],
-    image: "/api/placeholder/400/300",
-    results: "100K+ downloads, 4.8 star rating on app stores"
+    title: "Cross-Platform Fitness App",
+    category: "Mobile App Development",
+    description: "Native mobile application for fitness tracking with social features, personalized workout plans, and health metrics integration across iOS and Android platforms.",
+    technologies: ["React Native", "Firebase", "MongoDB", "HealthKit"],
+    image: "/images/fitness.svg",
+    results: "150K+ downloads, 4.8 star rating, 85% user retention rate"
   },
   {
-    title: "SaaS API Platform",
-    category: "API Development",
-    description: "Scalable REST API for a SaaS platform handling millions of requests daily.",
-    technologies: ["Node.js", "GraphQL", "Redis", "AWS"],
-    image: "/api/placeholder/400/300",
-    results: "99.9% uptime, serving 10M+ API calls monthly"
+    title: "Scalable SaaS API Platform",
+    category: "API Development & Integrations",
+    description: "High-performance REST and GraphQL APIs for enterprise SaaS platform with microservices architecture, third-party integrations, and comprehensive documentation.",
+    technologies: ["Node.js", "GraphQL", "Redis", "AWS Lambda"],
+    image: "/images/api.svg",
+    results: "99.9% uptime, 25M+ API calls monthly, 50+ integrated services"
   },
   {
-    title: "Cloud Migration",
-    category: "Cloud Hosting",
-    description: "Complete migration from on-premises to cloud infrastructure with DevOps automation.",
+    title: "Cloud Infrastructure Migration",
+    category: "Cloud Hosting & DevOps",
+    description: "Complete migration from legacy on-premises infrastructure to scalable cloud environment with automated CI/CD pipelines, monitoring, and disaster recovery.",
     technologies: ["AWS", "Docker", "Kubernetes", "Terraform"],
-    image: "/api/placeholder/400/300",
-    results: "60% cost reduction, 99.95% uptime achieved"
+    image: "/images/cloud.svg",
+    results: "70% cost reduction, 99.95% uptime, 10x faster deployments"
   },
   {
-    title: "Healthcare Management System",
-    category: "Web Development",
-    description: "Secure web application for healthcare providers with patient management and reporting.",
-    technologies: ["React", "Python", "PostgreSQL", "Docker"],
-    image: "/api/placeholder/400/300",
-    results: "HIPAA compliant, 40% efficiency improvement"
+    title: "Automated Testing Suite",
+    category: "QA Testing Services",
+    description: "Comprehensive quality assurance framework with automated testing, performance testing, and security testing for web and mobile applications.",
+    technologies: ["Selenium", "Cypress", "Jest", "Postman", "JMeter"],
+    image: "/images/api.svg",
+    results: "95% test coverage, 80% reduction in bugs, 24/7 automated testing"
   },
   {
-    title: "Real Estate App",
-    category: "Mobile Development",
-    description: "iOS and Android app for property listings with AR visualization and mortgage calculator.",
-    technologies: ["Flutter", "Firebase", "Google Maps API"],
-    image: "/api/placeholder/400/300",
-    results: "50K+ active users, featured on App Store"
+    title: "Enterprise Security Implementation",
+    category: "App & Network Security Services",
+    description: "End-to-end security solution including penetration testing, network security hardening, data encryption, and compliance frameworks for enterprise applications.",
+    technologies: ["OWASP", "NIST", "Firewalls", "SIEM", "Encryption"],
+    image: "/images/healthcare.svg",
+    results: "Zero security breaches, SOC 2 Type II compliant, 100% data encryption"
+  },
+  {
+    title: "ISO 27001 Compliance Audit",
+    category: "Security Audits",
+    description: "Comprehensive security audit and compliance assessment leading to ISO 27001 certification, including risk assessment, gap analysis, and remediation roadmap.",
+    technologies: ["ISO 27001", "ISO 9001", "SOC 2", "Cert-In", "NIST"],
+    image: "/images/cloud.svg",
+    results: "ISO 27001 certified, 40 vulnerabilities remediated, 100% compliance achieved"
   }
 ];
 
@@ -81,9 +89,11 @@ export default function PortfolioPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {projects.map((project, index) => (
               <div key={index} className="bg-gray-50 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                <div className="h-48 bg-gray-300 flex items-center justify-center">
-                  <span className="text-gray-500 text-sm">Project Image</span>
-                </div>
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-48 object-cover"
+                />
 
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-3">
